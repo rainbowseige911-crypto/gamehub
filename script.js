@@ -55,7 +55,12 @@ selectedCategory = button.dataset.category;
 displayGames();
 });
 });
-
+{
+name: "1v1.LOL Reloaded",
+category: "Action",
+description: "Play 1v1.LOL Reloaded.",
+url: "https://1v1lolreloaded.com"
+}
 search.addEventListener("input", displayGames);
 
 displayGames();
